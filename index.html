@@ -61,7 +61,17 @@
     .final-graph img { display:block; width:100%; max-width:880px; height:auto; margin:auto; border-radius:8px; }
     .final-graph figcaption { text-align:left; font-size:13px; line-height:1.5; color:var(--muted); margin-top:12px; padding-top:10px; border-top:1px solid var(--line); }
     .final-graph figcaption strong { color:var(--navy); }
-
+ 
+    .repo-links { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 22px; }
+    .repo-links a { font-size:13px; color:var(--navy); background:white; border:1px solid var(--line); border-radius:99px; padding:7px 14px; text-decoration:none; }
+    .repo-links a:hover { border-color:var(--blue); color:var(--blue); }
+    .interpretation { background:white; border:1px solid var(--line); border-radius:12px; padding:28px 30px; margin:0 0 30px; }
+    .interpretation h3 { font-size:20px; margin:0 0 4px; color:var(--navy); }
+    .interpretation .kicker { font-size:13px; color:var(--muted); margin:0 0 18px; }
+    .interpretation p { font-size:15px; margin:0 0 14px; }
+    .interpretation p:last-child { margin-bottom:0; }
+    .interpretation .pull { border-left:4px solid var(--navy); background:#eff5f7; border-radius:0 8px 8px 0; padding:14px 18px; font-size:16px; font-weight:600; color:var(--navy); margin:18px 0; }
+ 
     footer { max-width:1050px; margin:0 auto; padding:25px 24px 40px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; }
     @media(max-width:760px) { .cards { grid-template-columns:repeat(2,1fr); } .stats { grid-template-columns:1fr; } .panel { overflow:auto; } }
     @media(max-width:430px) { .cards { grid-template-columns:1fr; } .heading-row { align-items:flex-start; flex-direction:column; } }
@@ -77,7 +87,7 @@
     </div>
   </header>
   <main class="wrap">
-    <div class="heading-row"><div><h2>Research overview</h2><div class="sub">Verified, de-duplicated educational dataset</div></div><span class="status">CLINICAL RESULTS VERIFIED — FINAL REPORT ADDED</span></div>
+    <div class="heading-row"><div><h2>Research overview</h2><div class="sub">Verified, de-duplicated educational dataset</div></div><span class="status">CLINICAL RESULTS VERIFIED — STUDENT REPORT TO ADD</span></div>
     <div class="stats">
       <div class="stat"><span>Patients analyzed</span><strong>2,400</strong></div>
       <div class="stat"><span>Partner hospitals</span><strong>4</strong></div>
@@ -118,15 +128,17 @@
       </div>
       <div class="note"><strong>Scientific note.</strong> These are fictional observational data. A difference in hospitalization rates cannot, on its own, demonstrate that a treatment is effective or harmful.</div>
     </section>
+    <!-- FINAL REPORT: STUDENTS COMPLETE THIS SECTION DURING THE GIT WORKSHOP. -->
     <section class="section" id="final-report">
       <h2>Final scientific report — Four Hospitals</h2>
       <p class="sub">Verified evidence from the four-hospital dataset, the key figure, and the research team's own interpretation.</p>
-
-
+      <p class="repo-links"><a href="https://github.com/morsilinamaria-bit" target="_blank" rel="noopener">GitHub Profile: github.com/morsilinamaria-bit</a><a href="https://github.com/morsilinamaria-bit/NOVIRA-26" target="_blank" rel="noopener">GitHub Repository: github.com/morsilinamaria-bit/NOVIRA-26</a></p>
+ 
+ 
       <article class="evidence">
         <h3>Evidence from the verified dataset</h3>
         <p class="sub">All values were recomputed from <code>NOVIRA26_cleaned.csv</code> with <code>analyse_novira26.py</code> and match the figures published above. Counts are shown as hospitalized / patients.</p>
-
+ 
         <div class="panel">
           <table aria-label="Hospitalization by treatment and baseline risk, with patient counts">
             <thead><tr><th>Baseline risk</th><th class="num">AVX-7</th><th class="num">Standard care</th></tr></thead>
@@ -138,7 +150,7 @@
             </tbody>
           </table>
         </div>
-
+ 
         <div class="panel evidence-gap">
           <table aria-label="Baseline risk composition of each treatment group">
             <thead><tr><th>Group composition</th><th class="num">Low</th><th class="num">Moderate</th><th class="num">High</th><th class="num">Total</th></tr></thead>
@@ -148,10 +160,10 @@
             </tbody>
           </table>
         </div>
-
+ 
         <div class="note"><strong>Data checks.</strong> 2,400 records with 2,400 unique patient IDs; hospital counts (606 + 833 + 420 + 541) and treatment counts (755 + 1,645) both sum to 2,400. The hospitalization, treatment and baseline-risk fields are complete. The 49 empty cells in the file are in <code>CRP_mg_L</code> (41) and <code>SpO2_pct</code> (8), which are not used in any published statistic.</div>
       </article>
-
+ 
       <h3 class="figure-title">Overall and Baseline Risk-Stratified Hospitalization Rates by Treatment</h3>
       <figure class="final-graph">
         <div class="chart-wrap">
@@ -169,36 +181,36 @@
           <line x1="70" x2="630" y1="40.0" y2="40.0" stroke="#dbe5e9"/><text x="62" y="45.0" font-size="13" text-anchor="end" fill="#617382">80</text>
           <line x1="70" x2="70" y1="36" y2="300" stroke="#8aa0ad"/>
           <text transform="translate(18 168) rotate(-90)" font-size="14" text-anchor="middle" fill="#253b4d">Hospitalization rate (%)</text>
-          <rect x="89" y="199.7" width="48" height="100.3" fill="#bd6b3b"/>
+          <rect x="89" y="199.7" width="48" height="100.3" fill="#15324b"/>
           <text x="113" y="193.7" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">30.9%</text>
           <text x="113" y="319" font-size="13" text-anchor="middle" fill="#617382">n=755</text>
-          <rect x="143" y="249.0" width="48" height="51.0" fill="#237892"/>
+          <rect x="143" y="249.0" width="48" height="51.0" fill="#7fc1dd"/>
           <text x="167" y="243.0" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">15.7%</text>
           <text x="167" y="319" font-size="13" text-anchor="middle" fill="#617382">n=1,645</text>
           <text x="140.0" y="342" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">Overall</text>
-          <rect x="229" y="291.4" width="48" height="8.6" fill="#bd6b3b"/>
+          <rect x="229" y="291.4" width="48" height="8.6" fill="#15324b"/>
           <text x="253" y="285.4" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">2.6%</text>
           <text x="253" y="319" font-size="13" text-anchor="middle" fill="#617382">n=114</text>
-          <rect x="283" y="270.4" width="48" height="29.6" fill="#237892"/>
+          <rect x="283" y="270.4" width="48" height="29.6" fill="#7fc1dd"/>
           <text x="307" y="264.4" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">9.1%</text>
           <text x="307" y="319" font-size="13" text-anchor="middle" fill="#617382">n=1,206</text>
           <text x="280.0" y="342" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">Low risk</text>
-          <rect x="369" y="246.2" width="48" height="53.8" fill="#bd6b3b"/>
+          <rect x="369" y="246.2" width="48" height="53.8" fill="#15324b"/>
           <text x="393" y="240.2" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">16.5%</text>
           <text x="393" y="319" font-size="13" text-anchor="middle" fill="#617382">n=284</text>
-          <rect x="423" y="205.3" width="48" height="94.7" fill="#237892"/>
+          <rect x="423" y="205.3" width="48" height="94.7" fill="#7fc1dd"/>
           <text x="447" y="199.3" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">29.1%</text>
           <text x="447" y="319" font-size="13" text-anchor="middle" fill="#617382">n=388</text>
           <text x="420.0" y="342" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">Moderate risk</text>
-          <rect x="509" y="133.4" width="48" height="166.6" fill="#bd6b3b"/>
+          <rect x="509" y="133.4" width="48" height="166.6" fill="#15324b"/>
           <text x="533" y="127.4" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">51.3%</text>
           <text x="533" y="319" font-size="13" text-anchor="middle" fill="#617382">n=357</text>
-          <rect x="563" y="77.0" width="48" height="223.0" fill="#237892"/>
+          <rect x="563" y="77.0" width="48" height="223.0" fill="#7fc1dd"/>
           <text x="587" y="71.0" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">68.6%</text>
           <text x="587" y="319" font-size="13" text-anchor="middle" fill="#617382">n=51</text>
           <text x="560.0" y="342" font-size="15" font-weight="700" text-anchor="middle" fill="#15324b">High risk</text>
-          <rect x="70" y="356" width="14" height="14" fill="#bd6b3b"/><text x="91" y="368" font-size="14" fill="#253b4d">AVX-7</text>
-          <rect x="160" y="356" width="14" height="14" fill="#237892"/><text x="181" y="368" font-size="14" fill="#253b4d">Standard care</text>
+          <rect x="70" y="356" width="14" height="14" fill="#15324b"/><text x="91" y="368" font-size="14" fill="#253b4d">AVX-7</text>
+          <rect x="160" y="356" width="14" height="14" fill="#7fc1dd"/><text x="181" y="368" font-size="14" fill="#253b4d">Standard care</text>
           <text x="630" y="368" font-size="13" text-anchor="end" fill="#617382">n = number of patients</text>
           <rect x="70" y="384" width="560" height="48" rx="6" fill="#eff5f7" stroke="#d3e0e6"/><rect x="70" y="384" width="4" height="48" rx="2" fill="#617382"/>
           <text x="86" y="404" font-size="14" font-weight="700" fill="#15324b">Baseline-risk distribution differs between treatment groups</text>
@@ -216,26 +228,26 @@
           <text x="14" y="16" font-size="12.5" font-weight="700" fill="#617382">Unstratified</text>
           <text x="14" y="116" font-size="12.5" font-weight="700" fill="#617382">Stratified by baseline risk</text><line x1="14" x2="348" y1="123" y2="123" stroke="#bed0da"/>
           <text x="14" y="38" font-size="14" font-weight="700" fill="#15324b">Overall</text>
-          <rect x="14" y="46" width="96.4" height="20" fill="#bd6b3b"/>
+          <rect x="14" y="46" width="96.4" height="20" fill="#15324b"/>
           <text x="116.4" y="61" font-size="13" fill="#15324b"><tspan font-weight="700">30.9%</tspan><tspan fill="#617382" dx="6" font-size="12">n=755</tspan></text>
-          <rect x="14" y="70" width="49.0" height="20" fill="#237892"/>
+          <rect x="14" y="70" width="49.0" height="20" fill="#7fc1dd"/>
           <text x="69.0" y="85" font-size="13" fill="#15324b"><tspan font-weight="700">15.7%</tspan><tspan fill="#617382" dx="6" font-size="12">n=1,645</tspan></text>
           <text x="14" y="148" font-size="14" font-weight="700" fill="#15324b">Low risk</text>
-          <rect x="14" y="156" width="8.2" height="20" fill="#bd6b3b"/>
+          <rect x="14" y="156" width="8.2" height="20" fill="#15324b"/>
           <text x="28.2" y="171" font-size="13" fill="#15324b"><tspan font-weight="700">2.6%</tspan><tspan fill="#617382" dx="6" font-size="12">n=114</tspan></text>
-          <rect x="14" y="180" width="28.5" height="20" fill="#237892"/>
+          <rect x="14" y="180" width="28.5" height="20" fill="#7fc1dd"/>
           <text x="48.5" y="195" font-size="13" fill="#15324b"><tspan font-weight="700">9.1%</tspan><tspan fill="#617382" dx="6" font-size="12">n=1,206</tspan></text>
           <text x="14" y="228" font-size="14" font-weight="700" fill="#15324b">Moderate risk</text>
-          <rect x="14" y="236" width="51.7" height="20" fill="#bd6b3b"/>
+          <rect x="14" y="236" width="51.7" height="20" fill="#15324b"/>
           <text x="71.7" y="251" font-size="13" fill="#15324b"><tspan font-weight="700">16.5%</tspan><tspan fill="#617382" dx="6" font-size="12">n=284</tspan></text>
-          <rect x="14" y="260" width="91.0" height="20" fill="#237892"/>
+          <rect x="14" y="260" width="91.0" height="20" fill="#7fc1dd"/>
           <text x="111.0" y="275" font-size="13" fill="#15324b"><tspan font-weight="700">29.1%</tspan><tspan fill="#617382" dx="6" font-size="12">n=388</tspan></text>
           <text x="14" y="308" font-size="14" font-weight="700" fill="#15324b">High risk</text>
-          <rect x="14" y="316" width="160.2" height="20" fill="#bd6b3b"/>
+          <rect x="14" y="316" width="160.2" height="20" fill="#15324b"/>
           <text x="180.2" y="331" font-size="13" fill="#15324b"><tspan font-weight="700">51.3%</tspan><tspan fill="#617382" dx="6" font-size="12">n=357</tspan></text>
-          <rect x="14" y="340" width="214.5" height="20" fill="#237892"/>
+          <rect x="14" y="340" width="214.5" height="20" fill="#7fc1dd"/>
           <text x="234.5" y="355" font-size="13" fill="#15324b"><tspan font-weight="700">68.6%</tspan><tspan fill="#617382" dx="6" font-size="12">n=51</tspan></text>
-          <rect x="14" y="428" width="13" height="13" fill="#bd6b3b"/><text x="33" y="439" font-size="13" fill="#253b4d">AVX-7</text><rect x="100" y="428" width="13" height="13" fill="#237892"/><text x="119" y="439" font-size="13" fill="#253b4d">Standard care</text><text x="348" y="439" font-size="12" text-anchor="end" fill="#617382">n = patients</text>
+          <rect x="14" y="428" width="13" height="13" fill="#15324b"/><text x="33" y="439" font-size="13" fill="#253b4d">AVX-7</text><rect x="100" y="428" width="13" height="13" fill="#7fc1dd"/><text x="119" y="439" font-size="13" fill="#253b4d">Standard care</text><text x="348" y="439" font-size="12" text-anchor="end" fill="#617382">n = patients</text>
           <rect x="14" y="452" width="334" height="100" rx="6" fill="#eff5f7" stroke="#d3e0e6"/><rect x="14" y="452" width="4" height="100" rx="2" fill="#617382"/>
           <text x="30" y="474" font-size="13" font-weight="700" fill="#15324b">Baseline-risk distribution differs</text>
           <text x="30" y="492" font-size="13" font-weight="700" fill="#15324b">between treatment groups</text>
@@ -246,25 +258,29 @@
         </div>
         <figcaption><strong>Figure 1.</strong> Hospitalization rate (%) by treatment group for all 2,400 patients combined (Overall) and separately within each baseline-risk category (Low, Moderate, High). The overall comparison does not account for baseline risk, whereas each stratified comparison is restricted to patients in the same baseline-risk category. Bars show observed proportions from fictional observational data; no confidence intervals or significance tests are displayed.</figcaption>
       </figure>
-
+ 
+      <article class="interpretation" id="scientific-interpretation">
+        <h3>Scientific interpretation</h3>
+        <p class="kicker">What the figure shows once you stop looking at the overall bars.</p>
+        <p>Look at the first pair of bars in Figure 1 and the story seems obvious: AVX-7 patients ended up in hospital twice as often (30.9% against 15.7%). Look at the other three pairs and the story flips. In every risk group, the AVX-7 bar is the shorter one. Same data, opposite message. The only thing that changed is whether we compared like with like.</p>
+        <div class="pull">The treatment groups were not the same kind of patients to begin with.</div>
+        <p>Nearly half of the AVX-7 group (47.3%) was high risk. In the standard care group it was 3.1%, which is 51 people out of 1,645. Baseline risk is also what drives hospitalization most strongly here: inside the AVX-7 group the rate climbs from 2.6% to 16.5% to 51.3% as risk goes up, a roughly twenty-fold jump. So a group packed with high-risk patients was always going to show a high overall rate, whatever the drug did.</p>
+        <p>A quick reweighting makes this concrete. This is our own back-of-envelope check, not a published statistic. If the 755 AVX-7 patients had been hospitalized at the standard care rates for their risk level, we would expect about 45% of them in hospital, not the 30.9% observed. Turn it around, and standard care patients treated at AVX-7 rates would sit near 7%, well under their observed 15.7%. The overall gap was mostly a story about who got the drug.</p>
+        <p>The gaps inside each category are also not tiny: 6.5 points in the low-risk group, 12.6 in the moderate group, 17.3 in the high-risk group. They get bigger as patients get sicker, which fits the idea that AVX-7 might help more where there is more to gain. We would not push that further. It is a pattern we noticed, not something we tested.</p>
+        <p>What worries us is the reason behind the imbalance. If clinicians gave AVX-7 mainly to patients who already looked worse, then something we cannot see in this file (age, comorbidities, how sick someone looked on arrival) may also differ between the groups. Adjusting for three risk bands removes the largest distortion, but it does not remove all of them. Some cells are also small, such as 114 low-risk AVX-7 patients and 51 high-risk standard care patients, so those bars could move a lot with a few more cases.</p>
+        <p>Our reading, then: the headline number was misleading, and the stratified comparison is the fairer one. It points in AVX-7's favor, but this is a teaching dataset with no randomization and no confidence intervals, so it points and nothing more.</p>
+      </article>
+ 
       <article class="final-conclusion" id="research-team-conclusion">
         <h3>Final conclusion</h3>
         <section class="conclusion-block">
           <h4>Scientific conclusion</h4>
+          <!-- Write your own conclusion inside the paragraph below. -->
           <p class="student-text" id="student-conclusion">The initial global analysis indicated a higher hospitalization rate among patients receiving AVX-7 than among those receiving standard care (30.9% vs. 15.7%), which could have suggested a less favorable prognosis for AVX-7. However, this pattern was reversed after comparing patients within their baseline risk categories. Hospitalization rates were consistently lower in the AVX-7 group across all three categories: low risk (2.6% vs. 9.1%), moderate risk (16.5% vs. 29.1%), and high risk (51.3% vs. 68.6%). This reversal is consistent with Simpson’s paradox and may be explained by a marked difference in baseline risk composition between the groups: 47.3% of AVX-7 patients were classified as high risk, compared with only 3.1% of patients receiving standard care. Thus, the global comparison does not fully account for the observed results, and baseline risk must be considered in their interpretation. Nevertheless, because the dataset is synthetic and observational, and other potential confounders may persist, these results do not permit the conclusion that AVX-7 reduces hospitalization.</p>
         </section>
       </article>
     </section>
   </main>
-  <footer>
-    <p>NOVIRA-26 Hospital Research Network · Fictional teaching simulation · No real patient data · Not a clinical recommendation.</p>
-    <p class="project-links">
-      GitHub profile:
-      <a href="https://github.com/morsilinamaria-bit" target="_blank" rel="noopener noreferrer">morsilinamaria-bit</a>
-      <span aria-hidden="true"> · </span>
-      Project repository:
-      <a href="https://github.com/morsilinamaria-bit/NOVIRA-26" target="_blank" rel="noopener noreferrer">NOVIRA-26</a>
-    </p>
-  </footer>
+  <footer>NOVIRA-26 Hospital Research Network · Fictional teaching simulation · No real patient data · Not a clinical recommendation.</footer>
 </body>
 </html>
